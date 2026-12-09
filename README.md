@@ -27,9 +27,9 @@ Or copy it by hand. The skill is the folder `skills/humanizer`; keep the folder 
 ```bash
 git clone https://github.com/Schinchu/humanizer
 # Claude Code, for all your projects:
-cp -r contentforge-humanizer/skills/humanizer ~/.claude/skills/humanizer
+cp -r humanizer/skills/humanizer ~/.claude/skills/humanizer
 # or for one project:
-cp -r contentforge-humanizer/skills/humanizer .claude/skills/humanizer
+cp -r humanizer/skills/humanizer .claude/skills/humanizer
 ```
 
 Any other Agent Skills client: copy `skills/humanizer` into that client's skills directory. The scan needs Python 3.9 or newer; the editing method works without it.
