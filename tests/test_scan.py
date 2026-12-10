@@ -423,7 +423,7 @@ class TestRepoFiles(unittest.TestCase):
     def test_readme(self):
         text = read(README)
         self.assertGreaterEqual(len(text.split()), 40)
-        self.assertIn("npx skills add Schinchu/humanizer", text)
+        self.assertIn("npx skills add shubham-chinchalkar/humanizer", text)
         self.assertNotIn("indranilbanerjee", text)
         self.assertIn("skills/humanizer", text)
 

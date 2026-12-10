@@ -19,13 +19,13 @@ It is a single Agent Skill that runs on any draft with no pipeline around it.
 With [skills.sh](https://skills.sh):
 
 ```bash
-npx skills add Schinchu/humanizer
+npx skills add shubham-chinchalkar/humanizer
 ```
 
 Or copy it by hand. The skill is the folder `skills/humanizer`; keep the folder name `humanizer`, because the Agent Skills standard requires it to match the skill's `name`.
 
 ```bash
-git clone https://github.com/Schinchu/humanizer
+git clone https://github.com/shubham-chinchalkar/humanizer
 # Claude Code, for all your projects:
 cp -r humanizer/skills/humanizer ~/.claude/skills/humanizer
 # or for one project:
