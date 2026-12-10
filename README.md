@@ -1,5 +1,7 @@
 # humanizer
 
+[![tests](https://github.com/shubham-chinchalkar/humanizer/actions/workflows/tests.yml/badge.svg)](https://github.com/shubham-chinchalkar/humanizer/actions/workflows/tests.yml) [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE) [![Latest release](https://img.shields.io/github/v/release/shubham-chinchalkar/humanizer?display_name=tag)](https://github.com/shubham-chinchalkar/humanizer/releases)
+
 One skill: edit your own draft so it reads naturally and specifically, with a small offline scan that shows you which sentences still sound like an unedited AI draft.
 
 This skill helps a writer edit their own draft so it reads naturally and specifically; it is not an AI detector for judging anyone else's writing, it makes no claim to beat or bypass any detector, and it neither detects nor removes watermarks.
